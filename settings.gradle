@@ -1,0 +1,5 @@
+rootProject.name = 'HrApp'
+
+include 'calculation-service'
+include 'candidate-service'
+include 'offer-service'
